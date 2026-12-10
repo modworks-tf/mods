@@ -6,10 +6,11 @@ TF2 mods made by modworks.tf, hosted here for download. Each mod is a [release](
 | --- | --- | --- |
 | Black Skybox | [1.0](https://github.com/modworks-tf/mods/releases/tag/black-skybox-1.0) | [modworks.tf](https://modworks.tf/app/mods/black-skybox) |
 | Custom Bullet Tracers | [1.0](https://github.com/modworks-tf/mods/releases/tag/custom-bullet-tracers-1.0) | [modworks.tf](https://modworks.tf/app/mods/custom-bullet-tracers) |
-| No First Person Shields | [0.5](https://github.com/modworks-tf/mods/releases/tag/no-first-person-shields-0.5) | [modworks.tf](https://modworks.tf/app/mods/no-first-person-shields) |
+| No First Person Shields | [1.0](https://github.com/modworks-tf/mods/releases/tag/no-first-person-shields-1.0) | [modworks.tf](https://modworks.tf/app/mods/no-first-person-shields) |
 
 ## Installing
 
 Put the `.vpk` into `tf/custom`, then restart the game. If the download is a `.zip`, unzip it first and put the `.vpk` or the mod's folder in.
 
 Custom Bullet Tracers has one `.vpk` per effect: keep just one of them in `tf/custom` at a time.
+
